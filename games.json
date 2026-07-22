@@ -4,7 +4,7 @@
       "id": "scuba-diver",
       "title": "Scuba Diver",
       "description": "Погружайся на глубину, собирай сокровища и избегай опасных обитателей океана!",
-      "thumbnail": "assets/thumbnails/scuba-diver.png",
+      "thumbnail": "assets/thumbnails/scuba-diver-cover.webp",
       "webUrl": "/scuba-diver/",
       "platforms": {
         "android": null,
@@ -13,6 +13,20 @@
       "tags": ["arcade", "underwater"],
       "featured": true,
       "releaseDate": "2026-07-21"
+    },
+    {
+      "id": "aquarium",
+      "title": "Aquarium",
+      "description": "Уворачивайся от опасной акулы в глубине океана, следи за запасом кислорода и собирай бонусы!",
+      "thumbnail": "assets/thumbnails/aquarium-cover.webp",
+      "webUrl": "/aquarium/",
+      "platforms": {
+        "android": null,
+        "ios": null
+      },
+      "tags": ["survival", "action"],
+      "featured": true,
+      "releaseDate": "2026-07-22"
     }
   ]
 }
