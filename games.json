@@ -1,0 +1,18 @@
+{
+  "games": [
+    {
+      "id": "scuba-diver",
+      "title": "Scuba Diver",
+      "description": "Погружайся на глубину, собирай сокровища и избегай опасных обитателей океана!",
+      "thumbnail": "assets/thumbnails/scuba-diver.png",
+      "webUrl": "/scuba-diver/",
+      "platforms": {
+        "android": null,
+        "ios": null
+      },
+      "tags": ["arcade", "underwater"],
+      "featured": true,
+      "releaseDate": "2026-07-21"
+    }
+  ]
+}
