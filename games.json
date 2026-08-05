@@ -27,6 +27,34 @@
       "tags": ["survival", "action"],
       "featured": true,
       "releaseDate": "2026-07-22"
+    },
+    {
+      "id": "minefight",
+      "title": "Minefight",
+      "description": "Эпичный пиксельный файтинг! Выбери бойца, используй суперудары и победи оппонента в серии раундов.",
+      "thumbnail": "assets/thumbnails/minefight-cover.webp",
+      "webUrl": "/minefight/",
+      "platforms": {
+        "android": null,
+        "ios": null
+      },
+      "tags": ["fighting", "action", "voxel"],
+      "featured": true,
+      "releaseDate": "2026-07-23"
+    },
+    {
+      "id": "dungeon",
+      "title": "Ashen Depths",
+      "description": "Исследуй мрачные подземелья в этой изометрической экшен-игре. Сражайся с монстрами, собирай лут и спускайся все глубже!",
+      "thumbnail": "assets/thumbnails/dungeon-cover.webp",
+      "webUrl": "/dungeon/",
+      "platforms": {
+        "android": null,
+        "ios": null
+      },
+      "tags": ["action", "rpg", "dungeon-crawler"],
+      "featured": true,
+      "releaseDate": "2026-08-05"
     }
   ]
 }
