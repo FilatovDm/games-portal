@@ -55,6 +55,20 @@
       "tags": ["action", "rpg", "dungeon-crawler"],
       "featured": true,
       "releaseDate": "2026-08-05"
+    },
+    {
+      "id": "space-art",
+      "title": "Дальний рубеж",
+      "description": "Проведи «Стриж» через метеоритный пояс, посади модуль на далёкую планету и защити экспедицию от её обитателей.",
+      "thumbnail": "assets/thumbnails/space-art-cover.webp",
+      "webUrl": "/space-art/",
+      "platforms": {
+        "android": null,
+        "ios": null
+      },
+      "tags": ["space", "arcade", "action"],
+      "featured": true,
+      "releaseDate": "2026-11-29"
     }
   ]
 }
