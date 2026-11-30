@@ -8,6 +8,6 @@
 | [Aquarium](https://games.filatech.ru/aquarium/) | [aquarium-game](https://github.com/FilatovDm/aquarium-game) |
 | [Minefight](https://games.filatech.ru/minefight/) | [minefight-game](https://github.com/FilatovDm/minefight-game) |
 | [Ashen Depths](https://games.filatech.ru/dungeon/) | [dungeon-game](https://github.com/FilatovDm/dungeon-game) |
-| [Дальний рубеж](https://games.filatech.ru/space-art/) | — |
+| [Дальний рубеж](https://games.filatech.ru/space-art/) | [space-art](https://github.com/FilatovDm/space-art) |
 
 Порядок добавления и размещения игр описан в [архитектуре платформы](docs/architecture.md).
